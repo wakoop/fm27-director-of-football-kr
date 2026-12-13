@@ -43,3 +43,5 @@ Ctrl + Shift + D를 누르면 단장실이 열립니다. 왼쪽 서류함에서 
 ## 문제가 생기면
 
 ZIP 안의 `Collect_Diagnostics.cmd`를 더블클릭해 나온 진단 파일과 스크린샷을 [이슈](https://github.com/wakoop/fm27-director-of-football-kr/issues)에 올려 주세요.
+
+> ☕ 모드가 마음에 드셨다면 후원해 주세요: [크티](https://ctee.kr/place/motta) · [투네이션](https://toon.at/donate/motta) (후원하지 않아도 모든 기능은 무료입니다)
